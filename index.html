@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hydration — Water Intake Tracker</title>
+  <meta name="description" content="Track your daily water intake, set goals, get nudges and build a hydration streak.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="bg-gradient-to-b from-sky-50 via-white to-emerald-50 min-h-screen text-slate-800 antialiased">
+  <header class="max-w-4xl mx-auto p-6 sm:p-10">
+    <div class="flex items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Hydration</h1>
+        <p class="mt-1 text-sm text-slate-600">Daily water tracker with smart nudges and streaks</p>
+      </div>
+      <div class="hidden sm:block">
+        <button id="helpBtn" class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/60 backdrop-blur border border-slate-200 text-slate-800 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-emerald-300" aria-label="Open help">Help</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="max-w-4xl mx-auto p-6 sm:p-10">
+    <!-- App content rendered by scripts/ui.js -->
+  </main>
+
+  <footer class="max-w-4xl mx-auto p-6 sm:p-10 text-sm text-slate-500">
+    <p>Designed with care — accessible, responsive, and persistent (localStorage).</p>
+  </footer>
+
+  <!-- Core libraries and modules (must be in this order) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="scripts/helpers.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
